@@ -1,7 +1,7 @@
 import Link from 'next/link';
 
 export const company = 'https://www.mogcia.net';
-export const privacy = company + '/privacy-policy';
+export const privacy = '/privacy-policy/';
 export const phone = '092-517-9804';
 export const tel = 'tel:0925179804';
 export const mail = 'info@mogcia.jp';

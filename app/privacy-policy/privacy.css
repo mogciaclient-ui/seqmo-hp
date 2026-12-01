@@ -1,0 +1,28 @@
+.privacy-page{background:#fff;color:#34566b;font-family:'seQmo Sans','Hiragino Kaku Gothic ProN',sans-serif}
+.privacy-wrap{width:min(100% - 64px,860px);margin-inline:auto}
+.privacy-heading{padding:72px 0 56px;background:#f0f9ff;border-bottom:1px solid #e0eff7}
+.privacy-page .privacy-eyebrow{font-size:.6875rem;letter-spacing:.16em;font-weight:500;color:#7498ab;margin:0 0 18px}
+.privacy-heading h1{font-size:clamp(1.5rem,3vw,2.25rem);font-weight:600;line-height:1.6;margin:0 0 16px}
+.privacy-heading h1+p{color:#607786;font-size:.9375rem;margin:0}
+.privacy-content{padding-top:48px;padding-bottom:72px}
+.privacy-intro,.privacy-body{font-size:.9375rem;line-height:2.1;color:#607786}
+.privacy-intro{margin:0 0 44px}
+.privacy-sections section{padding:30px 0;border-top:1px solid #dcebf3}
+.privacy-sections h2{display:flex;align-items:center;gap:16px;font-size:1.125rem;font-weight:600;line-height:1.8;margin:0 0 18px}
+.privacy-sections h2 span{display:grid;place-items:center;flex:none;width:38px;height:38px;border-radius:50%;background:#e8f6ff;color:#7498ab;font-size:.8125rem;font-weight:500}
+.privacy-body p{margin:0}
+.privacy-body p+p{margin-top:14px}
+.privacy-body ul{padding-left:1.4em;margin:16px 0}
+.privacy-body li{padding-left:4px;margin:6px 0}
+.privacy-body li::marker{color:#8bbfd9}
+.privacy-contact{margin-top:28px;padding:32px;background:#f0f9ff;border:1px solid #dcebf3;border-radius:16px}
+.privacy-contact h2{font-size:1.125rem;font-weight:600;line-height:1.8;margin:0 0 16px}
+.privacy-contact>p:not(.privacy-eyebrow){font-size:.875rem;line-height:2;color:#607786}
+.privacy-contact address{font-style:normal;font-size:.875rem;line-height:2;margin:22px 0;color:#607786}
+.privacy-contact-links{display:flex;flex-wrap:wrap;gap:12px 28px}
+.privacy-contact-links a{color:#34566b;font-size:1rem;text-decoration:none;overflow-wrap:anywhere}
+.privacy-contact-links a:hover{color:#568ba8}
+.privacy-contact .privacy-hours{margin-top:14px;font-size:.75rem!important}
+.privacy-home{display:table;margin:38px auto 0;color:#607786;font-size:.875rem;text-decoration:none;padding:10px}
+.privacy-home:hover{color:#34566b}
+@media(max-width:600px){.privacy-wrap{width:calc(100% - 40px)}.privacy-heading{padding:44px 0 36px}.privacy-content{padding-top:32px;padding-bottom:48px}.privacy-intro,.privacy-body{font-size:.875rem}.privacy-sections h2{font-size:1rem;gap:12px;align-items:flex-start}.privacy-sections section{padding:24px 0}.privacy-contact{padding:24px}.privacy-contact h2{font-size:1rem}}
