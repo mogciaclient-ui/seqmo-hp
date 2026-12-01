@@ -7,8 +7,8 @@ import './site-header.css';
 import './globals.css';
 import './footer.css';
 
-const siteTitle = 'seQmo.｜セキュリティに、AIという視点を';
-const siteDescription = '古い業務システムの見直し・作り直しから、保守・セキュリティ監視までまとめてサポート　AIでアクセスや操作、稼働状況を分析し、システムの中を見える化します';
+const siteTitle = 'seQmo.｜AIによるシステムセキュリティ監視';
+const siteDescription = '業務システムやホームページに潜むセキュリティリスクを、AIで継続的に監視・分析し、分かりやすくお知らせするseQmo.。現在の状態や管理上の課題を確認できる無料セキュリティ診断も実施しています。';
 const shareLogo = { url: '/seqmo-share-white.jpg', width: 1200, height: 630, alt: 'seQmo.' };
 
 export const metadata = {
