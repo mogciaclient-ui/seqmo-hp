@@ -1,26 +1,11 @@
-'use client';
-
-import { useEffect, useRef, useState } from 'react';
+import Image from 'next/image';
 
 export default function ProblemResolution() {
-  const elementRef = useRef(null);
-  const [visible, setVisible] = useState(false);
-
-  useEffect(() => {
-    const observer = new IntersectionObserver(([entry]) => {
-      if (entry.isIntersecting) {
-        setVisible(true);
-        observer.disconnect();
-      }
-    }, { threshold: 0.6 });
-
-    observer.observe(elementRef.current);
-    return () => observer.disconnect();
-  }, []);
-
   return <div className="problem-resolution">
-    <p ref={elementRef} className={`resolution-copy${visible ? ' is-visible' : ''}`}>
-      そのお悩みseQmo<span className="brand-dot">.</span>が解決します
+    <p className="resolution-intro">そのお悩み</p>
+    <p className="resolution-signature">
+      <Image src="/seqmo-logo.png" width={1808} height={495} unoptimized alt="seQmo."/>
+      <span>が解決します</span>
     </p>
   </div>;
 }

@@ -7,9 +7,10 @@ export const tel = 'tel:0925179804';
 export const mail = 'info@mogcia.jp';
 export const hours = '平日 10:00 - 17:00（土日祝除く）';
 export const nav = [
-  ['機能', '/#features'],
+  ['seQmo.とは', '/#features'],
+  ['システム再構築', '/#rebuild'],
+  ['料金プラン', '/#pricing'],
   ['無料診断', '/#freecheck'],
-  ['料金', '/#pricing'],
   ['よくある質問', '/#faq'],
 ];
 

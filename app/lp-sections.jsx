@@ -3,20 +3,16 @@ import BrandText from './brand-text';
 import ProblemResolution from './problem-resolution';
 
 export function Problem() {
-  return <section className="s white" id="problem"><div className="s-inner">
-
-<div className="head problem-heading"><h2><span className="heading-phrase">こんな<span className="problem-heading-emphasis"><span className="problem-heading-rays" aria-hidden="true"><i/><i/><i/></span>お悩み</span></span><span className="heading-phrase problem-heading-ending">ありませんか？</span></h2>
-<p className="sub" style={{fontWeight:"400"}}>セキュリティ対策から日々のシステム管理まで<br />こんな不安や疑問を抱えていませんか？</p></div><div className="problem-design" data-circle-design="double"><div className="problem-circles"><div className="problem-circle" style={{"--problem-shadow":"#8fd4fe"}}>
-<p className="problem-circle-title"><span >情報漏洩のニュースを<br/>見るたび<br/>自社も心配になる</span></p><span className="problem-person-icon"><img src="/problem-security-news.png" alt="自社のセキュリティを心配するオフィスワーカー" width="1254" height="1254" loading="lazy"/></span></div><div className="problem-circle" style={{"--problem-shadow":"#8fd4fe"}}>
-<p className="problem-circle-title"><span >セキュリティ対策<br/>何から手をつければ<br/>いいか分からない</span></p><span className="problem-person-icon"><img src="/problem-security-measures.png" alt="セキュリティ対策に悩むITワーカー" width="1254" height="1254" loading="lazy"/></span></div><div className="problem-circle" style={{"--problem-shadow":"#8fd4fe"}}>
-<p className="problem-circle-title"><span >古い業務システムを<br/>このまま使い続けて<br/>いいのか不安</span></p><span className="problem-person-icon"><img src="/problem-legacy-system.png" alt="古いシステムに不安を感じるワーカー" width="1254" height="1254" loading="lazy"/></span></div><div className="problem-circle" style={{"--problem-shadow":"#8fd4fe"}}>
-<p className="problem-circle-title"><span >システムに詳しい<br/>社員がいない</span></p><span className="problem-person-icon"><img src="/problem-it-staff.png" alt="IT人材不足に悩むビジネスマン" width="1254" height="1254" loading="lazy"/></span></div></div></div><div style={{position:"relative",maxWidth:"1040px",margin:"64px auto 0"}}>
-<div style={{height:"3px",background:"#1f1b18"}}></div>
-<span className="problem-divider-arrow" aria-hidden="true"/>
-</div>
-<ProblemResolution/>
-
-
+  const concerns = [
+    ['情報漏洩のニュースを見るたび、自社も心配になる','problem-security-news.png','自社のセキュリティを心配するオフィスワーカー'],
+    ['セキュリティ対策、何から手をつければいいか分からない','problem-security-measures.png','セキュリティ対策に悩む担当者'],
+    ['古い業務システムを、このまま使い続けていいのか不安','problem-legacy-system.png','古いシステムに不安を感じる担当者'],
+    ['システムに詳しい社員がいない','problem-it-staff.png','システム管理に悩む担当者'],
+  ];
+  return <section className="s white refined-problem" id="problem"><div className="s-inner">
+    <div className="refined-problem-heading"><div><p className="refined-problem-label">YOUR CONCERNS</p><h2>こんな<span className="refined-problem-accent">お悩み</span>ありませんか？</h2></div><p>セキュリティ対策から日々のシステム管理まで<br/>こんな不安や疑問を抱えていませんか？</p></div>
+    <div className="refined-concerns">{concerns.map(([text,image,alt])=><article className="refined-concern" key={image}><p>{text}</p><img src={'/'+image} width="1254" height="1254" alt={alt} loading="lazy"/></article>)}</div>
+    <ProblemResolution/>
   </div></section>;
 }
 

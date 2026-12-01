@@ -19,7 +19,7 @@ export function Evolution() {
 
 const REBUILD_STEPS = [
   ['無料診断', 'sky', '現状を確認', ['外部から確認できる設定や', '使用技術・脆弱性情報を調査']],
-  ['MOGCIA', 'pink', '作り直す', ['見つかった問題を', 'MOGCIAが改修・作り直し']],
+  ['seQmo.', 'pink', '作り直す', ['見つかった問題を', 'seQmo.が改修・作り直し']],
   ['seQmo.', 'mint', '見守り続ける', ['新しいシステムも', '24時間見守る']],
 ];
 
@@ -28,7 +28,7 @@ export function Rebuild() {
     <div className="head">
       <p className="label">FROM CHECK TO REBUILD</p>
       <h2><span className="heading-phrase">システムの改修・再構築も</span><span className="heading-phrase">サポート</span></h2>
-      <p className="sub" style={{fontWeight:"400",lineHeight:"2"}}><BrandText>{'診断結果をもとに必要な追加調査を行い、MOGCIAが改修・作り直しをご提案します'}</BrandText><br/><BrandText>{'既存の仕組みを活かす改修か、新たなシステムへの再構築か、状態とご要望に合わせてご提案します'}</BrandText></p>
+      <p className="sub" style={{fontWeight:"400",lineHeight:"2"}}><BrandText>{'診断結果をもとに必要な追加調査を行い、seQmo.が改修・作り直しをご提案します'}</BrandText><br/><BrandText>{'既存の仕組みを活かす改修か、新たなシステムへの再構築か、状態とご要望に合わせてご提案します'}</BrandText></p>
     </div>
     <ol className="rebuild-flow">
       {REBUILD_STEPS.map(([who, tone, title, lines], i) => (

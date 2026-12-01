@@ -1,3 +1,7 @@
+@font-face{font-family:'seQmo Sans';font-style:normal;font-weight:400;font-display:swap;src:url('/fonts/noto-sans-jp-400.ttf') format('truetype')}
+@font-face{font-family:'seQmo Sans';font-style:normal;font-weight:500;font-display:swap;src:url('/fonts/noto-sans-jp-500.ttf') format('truetype')}
+@font-face{font-family:'seQmo Sans';font-style:normal;font-weight:600;font-display:swap;src:url('/fonts/noto-sans-jp-600.ttf') format('truetype')}
+@font-face{font-family:'seQmo Sans';font-style:normal;font-weight:700;font-display:swap;src:url('/fonts/noto-sans-jp-700.ttf') format('truetype')}
 :root {
   --ink:#1f1b18;
   --sky:#8fd4fe;
@@ -340,3 +344,10 @@ footer { background:#fff; color:var(--ink); border-top:1px solid #c9e1ef; paddin
   .header .header-contact { padding:8px 12px; font-size:.8125rem; }
   .header .header-contact-arrow-circle { display:none; }
 }
+
+.wf-wordmark{font-family:Arial,sans-serif;font-size:29px;font-weight:700;letter-spacing:-1.2px;line-height:1.2;color:#006e9f}.brand:has(.wf-wordmark),.footer-brand:has(.wf-wordmark){text-decoration:none}.wf-footer-bottom{display:flex;flex-wrap:wrap;gap:12px;margin-top:46px;padding-top:20px;border-top:1px solid #b6e2f7;font-size:.75rem}.wf-footer-bottom a{text-decoration:none}.wf-footer-bottom>a:last-child{margin-left:auto}
+
+footer a,footer a:hover,footer a:focus-visible{text-decoration:none}
+footer .footer-brand{display:inline-block;margin-bottom:16px}
+footer .footer-brand img{width:120px;height:auto;mix-blend-mode:normal}
+footer .footer-links a:hover,footer .wf-footer-bottom a:hover{color:#006e9f}

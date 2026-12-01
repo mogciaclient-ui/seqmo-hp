@@ -1,0 +1,32 @@
+/* Shared navigation stays available at every screen size. */
+.site-header.header{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid #e7eef3;box-shadow:0 2px 18px #172c4205;font-family:'seQmo Sans','Hiragino Kaku Gothic ProN',sans-serif}
+.site-header.header .header-inner{min-height:84px;gap:28px}
+.site-header .brand img{width:112px;height:auto}
+.site-header.header .site-navigation{display:flex;gap:26px;overflow:visible;padding:0;font-weight:500;font-size:.875rem}
+.site-navigation a{position:relative;padding:12px 0;color:#314358;transition:color .2s}
+.site-navigation a:hover{color:#66899e;text-decoration:none}
+.site-header.header .header-contact{min-height:44px;padding:12px 20px;border:1px solid #86c5e8;border-radius:3px;background:#bce5fd;color:#234c63;box-shadow:none;text-decoration:none;font-size:.8125rem;font-weight:500;letter-spacing:.04em}
+.site-header.header .header-contact:hover{background:#a4dcfb;border-color:#71b9df;transform:none}
+.menu-toggle{display:none}
+@media(max-width:1100px){
+  .site-header.header .header-inner{gap:20px;min-height:72px}
+  .site-header.header .site-navigation{display:none;position:absolute;top:100%;left:0;right:0;padding:18px 24px 24px;background:white;border:1px solid #e4edf3;border-top:0;border-radius:0 0 12px 12px;box-shadow:0 16px 24px #172c4210}
+  .site-header.header .site-navigation.is-open{display:grid;grid-template-columns:1fr 1fr;gap:0 26px}
+  .site-navigation a{padding:16px 0;border-bottom:0;font-size:.9375rem;white-space:normal}
+  .menu-toggle{display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:8px 0 8px 8px;border:0;background:none;cursor:pointer;color:#22364c;font-size:.8125rem;font-weight:500;flex:none}
+  .menu-toggle-icon{display:flex;flex-direction:column;justify-content:center;gap:6px;width:22px;height:24px}
+  .menu-toggle-icon i{width:22px;height:1.5px;background:currentColor;transition:transform .2s}
+  .menu-toggle[aria-expanded=true] i:first-child{transform:translateY(3.75px) rotate(45deg)}
+  .menu-toggle[aria-expanded=true] i:last-child{transform:translateY(-3.75px) rotate(-45deg)}
+}
+@media(max-width:480px){
+  .site-header.header .header-inner{gap:14px;min-height:68px}
+  .site-header .brand img{width:88px}
+  .site-header.header .header-contact{padding:9px 12px;min-height:40px;font-size:.75rem}
+  .menu-toggle{flex-direction:column;gap:0;padding:4px 0;font-size:.625rem;min-width:42px;line-height:1.5}
+  .site-header.header .site-navigation.is-open{grid-template-columns:1fr;padding:10px 20px 20px}
+}
+
+.site-header .site-navigation a,.site-header .site-navigation a:hover,.site-header .site-navigation a:focus-visible{text-decoration:none;border-bottom:0}
+.site-header .site-navigation a::after{content:none}
+.menu-toggle{width:44px;padding:0}
