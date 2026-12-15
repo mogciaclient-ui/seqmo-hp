@@ -206,7 +206,7 @@ export default function Home(){return <div className="home lp wf-home">
     ],['※システム開発費は別途必要です','※システムの修正・更新は、個別の保守契約に基づく対応となります']],
   ].map(([label,name,target,tagline,description,points,notes])=><article className="wf-pricing-plan" key={name}>
     <div className="wf-plan-heading"><p className="wf-plan-label">{label}</p><h3>{name}</h3><p className="wf-plan-target">{target}</p></div>
-    <p className="wf-plan-price">月額 <strong>25,000<span>円</span></strong></p>
+    <p className="wf-plan-price"><strong>お問い合わせ</strong></p>
     <div className="wf-plan-overview"><p className="wf-plan-tagline"><strong>{tagline}</strong></p><p className="wf-plan-description">{description}</p><ul>{points.map(point=><li key={point}>{point}</li>)}</ul></div>
     <div className="wf-plan-notes">{notes.map(note=><p className="wf-plan-note" key={note}>{note}</p>)}</div>
   </article>)}</div>
@@ -231,7 +231,7 @@ export default function Home(){return <div className="home lp wf-home">
     ['月次セキュリティ管理報告書','○','○'],
     ['セキュリティ管理実施報告書','○','○'],
     ['インシデント記録報告書','○','○'],
-    ['月額料金',<strong>¥25,000</strong>,<strong>¥25,000</strong>],
+    ['月額料金',<strong>お問い合わせ</strong>,<strong>お問い合わせ</strong>],
   ]}/>
   <ul className="wf-plan-legend"><li>○：プランの標準対応項目</li><li>△：システムの構成や環境によって対応可否・監視範囲が異なる項目</li><li>―：対象外</li></ul>
   <div className="wf-plan-disclosures">
